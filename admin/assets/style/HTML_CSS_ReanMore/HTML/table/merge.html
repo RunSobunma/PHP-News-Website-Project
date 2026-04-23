@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,td,th{
+            border: 1px solid purple;
+            padding: 20px;
+            border-collapse: collapse;
+        }
+    </style>
+</head>
+<body>
+    <!-- merge col -->
+    <table>
+        <tr>
+            <th colspan="2" >Full Name</th>
+            <th>gender</th>
+        </tr>
+        <tr>
+            <td>Run</td>
+            <td>Sobunma</td>
+            <td>Male</td>
+        </tr>
+    </table><br/>
+    <!-- merge row -->
+    <table>
+        <tr>
+            <th>Full Name</th>
+            <td>Run Sobunma</td>
+            
+        </tr>
+        <tr>
+            <th rowspan="2" >phone</th>
+            <td>123456734</td>
+        </tr>
+        <tr>
+            <!-- merge -->
+            <td>123456734</td>
+        </tr>
+    </table>
+</body>
+</html>
